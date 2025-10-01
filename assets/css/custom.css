@@ -1,0 +1,72 @@
+/* Custom CSS for Airstro Flight Booking System */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --background-color: #f8f9fa;
+    --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background-color);
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.search-card {
+    margin-top: 50px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--card-shadow);
+    background: #fff;
+}
+
+.flight-result-card {
+    margin-bottom: 20px;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s;
+}
+
+.flight-result-card:hover {
+    transform: translateY(-3px);
+}
+
+.flight-info h5 {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.price-section {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--success-color);
+}
+
+.ticket-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px;
+    border-radius: 8px 8px 0 0;
+}
+
+.ticket-details-box {
+    border: 1px solid #dee2e6;
+    padding: 20px;
+    border-radius: 0 0 8px 8px;
+    background: #fff;
+}
+
+.btn-primary, .btn-success {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover, .btn-success:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
